@@ -2,7 +2,7 @@
 
 Software developer from South Africa with a BSc Honours in Computer Science and Information Systems from Nelson Mandela University. I build machine learning systems and the apps that put them in people's hands, and I'm most at home where AI meets cybersecurity.
 
-- 🛡️ **Honours project:** [SmishShield](https://github.com/Zaza7777777/Phishing-Shield), an Android app that catches SMS phishing on the phone itself, using a TF-IDF and Naive Bayes / Logistic Regression model running on device with ONNX
+- 🛡️ **Honours project:** [SmishShield](https://github.com/Zaza7777777/Replit_Smish), an Android app that catches SMS phishing on the phone itself, using a TF-IDF and Naive Bayes / Logistic Regression model running on device with ONNX
 - 💼 **Now:** freelance developer, building features for a mechanical seal inspection and reporting system
 - 🎮 **Also into:** game development, AR and 3D mechanics
 - 🔎 **Looking for:** a software developer role, and happy to relocate
